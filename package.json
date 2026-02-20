@@ -6,7 +6,7 @@
     "@effect/vitest": "~0.22.2",
     "typescript": "~5.8.2",
     "viem": "^2.26.2",
-    "vite": "~6.3.1",
+    "vite": "~6.4.1",
     "vitest": "~3.1.2"
   },
   "pnpm": {
