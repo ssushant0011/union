@@ -35,7 +35,7 @@
     "@scure/base": "^1.2.4",
     "@supabase/supabase-js": "^2.49.4",
     "@sveltejs/adapter-static": "^3.0.8",
-    "@sveltejs/kit": "^2.20.7",
+    "@sveltejs/kit": "^2.53.3",
     "@sveltejs/vite-plugin-svelte": "^5.0.3",
     "@tailwindcss/vite": "^4.1.4",
     "@testing-library/jest-dom": "^6.6.3",
@@ -46,14 +46,14 @@
     "@wagmi/core": "^2.16.7",
     "@web3modal/wagmi": "5.1.11",
     "clsx": "^2.1.1",
-    "effect": "3.15.2",
+    "effect": "3.20.0",
     "eslint": "^9.24.0",
     "eslint-plugin-svelte": "^3.5.1",
     "globals": "^16.0.0",
     "gql.tada": "^1.8.10",
     "graphql": "^16.10.0",
     "graphql-request": "^7.1.2",
-    "happy-dom": "^17.4.4",
+    "happy-dom": "^20.0.2",
     "ox": "^0.6.9",
     "rehype-rewrite": "^4.0.2",
     "rehype-stringify": "^10.0.1",
@@ -67,6 +67,6 @@
     "unified": "^11.0.5",
     "vfile": "^6.0.3",
     "viem": "^2.27.2",
-    "vite": "^6.3.1"
+    "vite": "^6.4.1"
   }
 }
